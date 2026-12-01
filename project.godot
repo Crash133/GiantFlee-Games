@@ -19,6 +19,7 @@ config/icon="uid://rtihn0740mrn"
 
 JuiceManager="*uid://x8vlvnup6xqy"
 CombatEvents="*res://Scripts/Combat/combat_events.gd"
+MCPBridge="*res://addons/godot_mcp/mcp_bridge.gd"
 
 [display]
 
