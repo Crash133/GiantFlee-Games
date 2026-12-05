@@ -20,7 +20,7 @@ script = ExtResource("1_u8ca5")
 [node name="ModelPivot" type="Node3D" parent="." unique_id=1390728165]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2017241136]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.77968615, -0.014133662)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.90651256, -0.014133662)
 shape = SubResource("CapsuleShape3D_den6e")
 debug_color = Color(0.95974445, 0.7983308, 0, 0.94509804)
 

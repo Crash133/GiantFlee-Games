@@ -1,8 +1,7 @@
-[gd_scene load_steps=2 format=3]
+[gd_scene format=3 uid="uid://yg8tqsvfbghu"]
 
 [ext_resource type="PackedScene" path="res://Scenes/Presentation/EnemyWarningAccent.tscn" id="1_base"]
 
-[node name="warning_common" instance=ExtResource("1_base")]
-warning_shape = 0
+[node name="warning_common" unique_id=297917164 instance=ExtResource("1_base")]
 size = 1.1
 warning_intensity = 1.8

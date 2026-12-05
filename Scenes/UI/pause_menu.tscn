@@ -1,4 +1,4 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://dm8nnh4ardbnk"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pause"]
 bg_color = Color(0.07, 0.07, 0.07, 0.88)
@@ -13,13 +13,13 @@ corner_radius_bottom_right = 12
 corner_radius_bottom_left = 12
 
 [node name="PauseMenu" type="Control" unique_id=1886489476]
+process_mode = 3
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-process_mode = 3
 
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=1566144864]
 custom_minimum_size = Vector2(500, 370)
@@ -51,23 +51,23 @@ theme_override_constants/separation = 10
 [node name="Button" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=275778949]
 custom_minimum_size = Vector2(0, 58)
 layout_mode = 2
-text = "RESUME"
 theme_override_font_sizes/font_size = 24
+text = "RESUME"
 
 [node name="Button2" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=677248446]
 custom_minimum_size = Vector2(0, 58)
 layout_mode = 2
-text = "OPTIONS"
 theme_override_font_sizes/font_size = 24
+text = "OPTIONS"
 
 [node name="Button3" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1127432644]
 custom_minimum_size = Vector2(0, 58)
 layout_mode = 2
-text = "QUIT TO MENU"
 theme_override_font_sizes/font_size = 24
+text = "QUIT TO MENU"
 
 [node name="Button4" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1470455981]
 custom_minimum_size = Vector2(0, 58)
 layout_mode = 2
-text = "QUIT GAME"
 theme_override_font_sizes/font_size = 24
+text = "QUIT GAME"

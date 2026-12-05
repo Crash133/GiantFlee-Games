@@ -1,12 +1,4 @@
-[gd_scene format=3]
-
-[ext_resource type="Texture2D" path="res://healthBarBG.png" id="2_q8na3"]
-[ext_resource type="Texture2D" path="res://Textures/Mantis.png" id="3_bcns5"]
-[ext_resource type="Texture2D" path="res://healthBarFill.png" id="3_oemdt"]
-[ext_resource type="Texture2D" path="res://Textures/Lance.png" id="4_d65p1"]
-[ext_resource type="Texture2D" path="res://Textures/dpad.png" id="5_2ij20"]
-[ext_resource type="Texture2D" path="res://Textures/Sword.png" id="6_84nwx"]
-[ext_resource type="Texture2D" path="res://Textures/Saber.png" id="7_3ldhc"]
+[gd_scene format=3 uid="uid://bx5nkyeee7f6p"]
 
 [node name="CombatUI" type="Control" unique_id=2082787565]
 layout_mode = 3
@@ -29,8 +21,6 @@ offset_right = 551.0
 offset_bottom = 58.0
 value = 100.0
 nine_patch_stretch = true
-texture_over = ExtResource("2_q8na3")
-texture_progress = ExtResource("3_oemdt")
 
 [node name="WeaponPanel" type="Control" parent="." unique_id=1664091533]
 layout_mode = 1
@@ -63,7 +53,6 @@ layout_mode = 2
 
 [node name="Mantis" type="TextureRect" parent="WeaponPanel/GridContainer" unique_id=69714332]
 layout_mode = 2
-texture = ExtResource("3_bcns5")
 expand_mode = 3
 stretch_mode = 5
 
@@ -72,19 +61,16 @@ layout_mode = 2
 
 [node name="Lance" type="TextureRect" parent="WeaponPanel/GridContainer" unique_id=154651007]
 layout_mode = 2
-texture = ExtResource("4_d65p1")
 expand_mode = 5
 stretch_mode = 4
 
 [node name="DPad" type="TextureRect" parent="WeaponPanel/GridContainer" unique_id=62255155]
 layout_mode = 2
-texture = ExtResource("5_2ij20")
 expand_mode = 5
 stretch_mode = 4
 
 [node name="Sword" type="TextureRect" parent="WeaponPanel/GridContainer" unique_id=631107856]
 layout_mode = 2
-texture = ExtResource("6_84nwx")
 expand_mode = 3
 stretch_mode = 4
 
@@ -93,7 +79,6 @@ layout_mode = 2
 
 [node name="Saber" type="TextureRect" parent="WeaponPanel/GridContainer" unique_id=1150534481]
 layout_mode = 2
-texture = ExtResource("7_3ldhc")
 expand_mode = 4
 stretch_mode = 4
 

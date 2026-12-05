@@ -1,27 +1,11 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://cabgo7fpawnjm"]
 
-[ext_resource type="FontFile" path="res://Assets/FrontEndPrototype/Xirod.otf" id="1_xhh6f"]
-[ext_resource type="Texture2D" path="res://Assets/FrontEndPrototype/frame.png" id="2_cayip"]
-[ext_resource type="Texture2D" path="res://Assets/FrontEndPrototype/Logo.png" id="3_cayip"]
+[ext_resource type="Theme" uid="uid://tul475l362fk" path="res://Theme.tres" id="1_mjmdf"]
+[ext_resource type="Texture2D" uid="uid://cfe3lwanf6tbv" path="res://Assets/FrontEndPrototype/Logo.png" id="3_cayip"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yot2d"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_q4evf"]
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6rymm"]
-texture = ExtResource("2_cayip")
-texture_margin_left = 115.70258
-texture_margin_top = 74.92114
-texture_margin_right = 137.49074
-texture_margin_bottom = 54.3948
-region_rect = Rect2(14.626102, 9.374165, 300.6665, 152.68512)
-
-[sub_resource type="Theme" id="Theme_yot2d"]
-Button/font_sizes/font_size = 32
-Button/fonts/font = ExtResource("1_xhh6f")
-Button/styles/normal = SubResource("StyleBoxTexture_6rymm")
-Button/styles/disabled = SubResource("StyleBoxTexture_6rymm")
-Button/colors/font_disabled = Color(0.68, 0.72, 0.76, 1)
 
 [sub_resource type="Theme" id="Theme_q4evf"]
 
@@ -75,8 +59,7 @@ theme_override_styles/separator = SubResource("StyleBoxEmpty_q4evf")
 [node name="ContinueButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=643350603]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
-size_flags_vertical = 1
-theme = SubResource("Theme_yot2d")
+theme = ExtResource("1_mjmdf")
 autowrap_mode = 2
 
 [node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/ContinueButton" unique_id=744756983]
@@ -103,14 +86,13 @@ vertical_alignment = 1
 layout_mode = 2
 theme_override_styles/separator = SubResource("StyleBoxEmpty_q4evf")
 
-[node name="NewGameButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="NewGameButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=958361271]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
-size_flags_vertical = 1
-theme = SubResource("Theme_yot2d")
+theme = ExtResource("1_mjmdf")
 autowrap_mode = 2
 
-[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/NewGameButton"]
+[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/NewGameButton" unique_id=1847819034]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -130,15 +112,14 @@ label_settings = SubResource("LabelSettings_nfsgq")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="HSeparatorNewGame" type="HSeparator" parent="PanelContainer/MarginContainer/VBoxContainer"]
+[node name="HSeparatorNewGame" type="HSeparator" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=181174313]
 layout_mode = 2
 theme_override_styles/separator = SubResource("StyleBoxEmpty_q4evf")
 
 [node name="OptionsButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1878921984]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
-size_flags_vertical = 1
-theme = SubResource("Theme_yot2d")
+theme = ExtResource("1_mjmdf")
 autowrap_mode = 2
 
 [node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/OptionsButton" unique_id=891174255]
@@ -168,8 +149,7 @@ theme_override_styles/separator = SubResource("StyleBoxEmpty_0wxno")
 [node name="QuitButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1528756093]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
-size_flags_vertical = 1
-theme = SubResource("Theme_yot2d")
+theme = ExtResource("1_mjmdf")
 autowrap_mode = 2
 
 [node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/QuitButton" unique_id=557777513]
@@ -196,6 +176,16 @@ vertical_alignment = 1
 layout_mode = 2
 theme_override_styles/separator = SubResource("StyleBoxEmpty_0wxno")
 
+[node name="ContinueReason" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1689045141]
+visible = false
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="RetryButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=539433096]
+visible = false
+layout_mode = 2
+text = "RETRY"
+
 [node name="Title" type="Control" parent="." unique_id=937992559]
 custom_minimum_size = Vector2(400, 200)
 layout_mode = 1
@@ -213,14 +203,3 @@ offset_right = 492.32556
 offset_bottom = 223.0
 texture = ExtResource("3_cayip")
 expand_mode = 1
-
-[node name="ContinueReason" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer"]
-visible = false
-layout_mode = 2
-horizontal_alignment = 1
-
-[node name="RetryButton" type="Button" parent="PanelContainer/MarginContainer/VBoxContainer"]
-visible = false
-layout_mode = 2
-focus_mode = 2
-text = "RETRY"

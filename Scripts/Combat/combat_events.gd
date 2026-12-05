@@ -1,5 +1,6 @@
 extends Node
 
+@warning_ignore_start("unused_signal")
 signal hit_landed(hit_data: HitData, target: Object)
 signal enemy_killed(target: Object, hit_data: HitData)
 signal parried(parrier: Object, attacker: Object)
@@ -17,3 +18,4 @@ signal heat_changed(owner: Object, value: float, maximum: float)
 signal battery_changed(value: float, maximum: float)
 signal staggered(owner: Object, duration_ticks: int)
 signal player_died
+@warning_ignore_restore("unused_signal")

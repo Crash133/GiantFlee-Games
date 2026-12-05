@@ -1,24 +1,34 @@
-[gd_scene load_steps=6 format=3]
+[gd_scene format=3 uid="uid://bpjiptfn53ejb"]
 
 [ext_resource type="PackedScene" path="res://Scenes/Components/EnemyBase.tscn" id="1"]
-[ext_resource type="Script" path="res://Scripts/Enemies/elite_enemy_controller.gd" id="2"]
-[ext_resource type="PackedScene" path="res://Assets/Objects/Exports/EliteEnemy/EliteAnimation.glb" id="3"]
-[ext_resource type="Script" path="res://Scripts/Presentation/enemy_animation_bridge.gd" id="p_bridge"]
+[ext_resource type="Script" uid="uid://k1wtqmkrvrg1" path="res://Scripts/Enemies/elite_enemy_controller.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://sp02pisn7etk" path="res://Assets/Objects/Exports/EliteEnemy/EliteAnimation.glb" id="3"]
+[ext_resource type="Texture2D" uid="uid://o206r34jmas0" path="res://Assets/UI/InputPrompts/keyboard_e_outline.png" id="7_7oqjp"]
+[ext_resource type="Script" uid="uid://cew1445qspjnx" path="res://Scripts/UI/execution_prompt.gd" id="8_uflev"]
+[ext_resource type="Script" uid="uid://c6vcc1hl3cdh0" path="res://Scripts/Presentation/enemy_animation_bridge.gd" id="p_bridge"]
 [ext_resource type="Resource" path="res://Resources/Presentation/Enemies/elite.tres" id="p_map"]
 [ext_resource type="Resource" path="res://Resources/Combat/Reactions/elite.tres" id="reaction_profile"]
 
-[node name="EliteEnemy" instance=ExtResource("1")]
-elite = true
+[node name="EliteEnemy" unique_id=1831599410 instance=ExtResource("1")]
+SPEED = 5.0
+tuning = null
 
-[node name="RoleVisual" parent="." instance=ExtResource("3")]
-transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
-
-[node name="Reactions" parent="."]
+[node name="Reactions" parent="." index="5"]
 profile = ExtResource("reaction_profile")
 
-[node name="RoleController" type="Node3D" parent="."]
+[node name="RoleVisual" parent="." index="6" unique_id=1413889981 instance=ExtResource("3")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="RoleController" type="Node3D" parent="." index="7" unique_id=578478085]
 script = ExtResource("2")
 
-[node name="AnimationBridge" type="Node" parent="."]
+[node name="AnimationBridge" type="Node" parent="." index="8" unique_id=403109201]
 script = ExtResource("p_bridge")
 map = ExtResource("p_map")
+
+[node name="Sprite3D" type="Sprite3D" parent="." index="9" unique_id=903301516]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 3.432313, 0)
+pixel_size = 0.015
+billboard = 1
+texture = ExtResource("7_7oqjp")
+script = ExtResource("8_uflev")

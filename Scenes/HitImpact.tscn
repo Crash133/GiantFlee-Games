@@ -1,23 +1,33 @@
 [gd_scene format=3 uid="uid://rg6basldpwl1"]
 
+[ext_resource type="Texture2D" uid="uid://beysbs20itb37" path="res://Assets/Textures/Particles/T_VFX_basic1.PNG" id="1_tkd5o"]
+
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_spc5r"]
 lifetime_randomness = 0.07
 emission_shape = 1
 emission_sphere_radius = 0.1
-direction = Vector3(0, 1, 0)
+direction = Vector3(10, 10, 10)
 spread = 180.0
 initial_velocity_min = 1.5
-initial_velocity_max = 3.5
+initial_velocity_max = 6.0
 gravity = Vector3(0, 0, 0)
 scale_min = 0.5
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fed1h"]
-albedo_color = Color(0.15334707, 0.5721432, 0.76940346, 1)
-emission_enabled = true
-emission = Color(0.62152386, 0.62152386, 0.6215238, 1)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4ibnn"]
+transparency = 1
+blend_mode = 1
+cull_mode = 2
+shading_mode = 0
+disable_ambient_light = true
+disable_fog = true
+vertex_color_use_as_albedo = true
+vertex_color_is_srgb = true
+albedo_color = Color(8.066951, 8.066951, 1.2922429, 1)
+albedo_texture = ExtResource("1_tkd5o")
+billboard_mode = 1
 
 [sub_resource type="QuadMesh" id="QuadMesh_spc5r"]
-material = SubResource("StandardMaterial3D_fed1h")
+material = SubResource("StandardMaterial3D_4ibnn")
 size = Vector2(0.12, 0.12)
 
 [sub_resource type="Skin" id="Skin_tkd5o"]
@@ -26,7 +36,7 @@ size = Vector2(0.12, 0.12)
 
 [node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=1019416535]
 emitting = false
-amount = 20
+amount = 12
 lifetime = 0.35
 one_shot = true
 explosiveness = 1.0

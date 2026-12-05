@@ -1,0 +1,58 @@
+[gd_resource type="Theme" format=3 uid="uid://tul475l362fk"]
+
+[ext_resource type="FontFile" uid="uid://il3ofageoubn" path="res://Assets/FrontEndPrototype/Xirod.otf" id="1_23v3e"]
+[ext_resource type="Texture2D" uid="uid://b701huw2pqoij" path="res://Assets/FrontEndPrototype/frame.png" id="2_k1aya"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6rymm"]
+texture = ExtResource("2_k1aya")
+texture_margin_left = 115.70258
+texture_margin_top = 74.92114
+texture_margin_right = 137.49074
+texture_margin_bottom = 54.3948
+region_rect = Rect2(14.626102, 9.374165, 300.6665, 152.68512)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_k1aya"]
+load_path = "res://.godot/imported/frame.png-7b72e76e3a19ffd9ba2e159cb7eab1af.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_j4jqe"]
+texture = SubResource("CompressedTexture2D_k1aya")
+texture_margin_left = 115.70258
+texture_margin_top = 74.92114
+texture_margin_right = 137.49074
+texture_margin_bottom = 54.3948
+region_rect = Rect2(14.626102, 9.374165, 300.6665, 152.68512)
+modulate_color = Color(2.6034334, 0.25998023, 0.25998023, 1)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_23v3e"]
+load_path = "res://.godot/imported/frame.png-7b72e76e3a19ffd9ba2e159cb7eab1af.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_k1aya"]
+texture = SubResource("CompressedTexture2D_23v3e")
+texture_margin_left = 115.70258
+texture_margin_top = 74.92114
+texture_margin_right = 137.49074
+texture_margin_bottom = 54.3948
+region_rect = Rect2(14.626102, 9.374165, 300.6665, 152.68512)
+modulate_color = Color(2.6034334, 0.25998023, 0.25998023, 1)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_j4jqe"]
+load_path = "res://.godot/imported/frame.png-7b72e76e3a19ffd9ba2e159cb7eab1af.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_c6xh3"]
+texture = SubResource("CompressedTexture2D_j4jqe")
+texture_margin_left = 115.70258
+texture_margin_top = 74.92114
+texture_margin_right = 137.49074
+texture_margin_bottom = 54.3948
+region_rect = Rect2(14.626102, 9.374165, 300.6665, 152.68512)
+modulate_color = Color(18.892, 18.892, 18.892, 1)
+
+[resource]
+Button/colors/font_disabled = Color(0.68, 0.72, 0.76, 1)
+Button/font_sizes/font_size = 32
+Button/fonts/font = ExtResource("1_23v3e")
+Button/styles/disabled = SubResource("StyleBoxTexture_6rymm")
+Button/styles/focus = SubResource("StyleBoxTexture_j4jqe")
+Button/styles/hover = SubResource("StyleBoxTexture_k1aya")
+Button/styles/normal = SubResource("StyleBoxTexture_6rymm")
+Button/styles/pressed = SubResource("StyleBoxTexture_c6xh3")
